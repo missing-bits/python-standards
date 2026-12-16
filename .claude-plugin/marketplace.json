@@ -1,0 +1,8 @@
+{
+  "name": "python-standards-dev",
+  "owner": { "name": "Missing Bits" },
+  "description": "Development marketplace for the python-standards plugin",
+  "plugins": [
+    { "name": "python-standards", "source": "./", "description": "Python coding standards for the uv + ruff + pytest + pyright toolchain: area skills, a code-review stack, a plan-review checklist, and a python-toolchain rule" }
+  ]
+}

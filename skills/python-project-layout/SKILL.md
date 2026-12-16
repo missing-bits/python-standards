@@ -27,6 +27,10 @@ projects and lockfile concepts)
 Sub-rules:
 - `uv.lock` not committed (id: `layout-uv-owns.uncommitted-lock`;
   severity: important)
+- dependencies installed or changed outside uv — `pip install`, a
+  hand-edited dependency list, system Python; a lock left stale by the
+  bypass falls under this sub-rule, not `uncommitted-lock` (id:
+  `layout-uv-owns.bypassed-uv`; severity: important)
 
 ## Tool ownership — mise and uv
 

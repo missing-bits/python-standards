@@ -1,8 +1,8 @@
 # Annotated example manifest — the single source of project truth.
 # Tool sections referenced by name from the other skills:
 #   [tool.ruff]    → python-code-style reference/ruff-config.toml
-#   [tool.pyright] → python-typing reference/pyright-config.md
-#   [tool.pytest.ini_options] → python-testing reference/pytest-config.md
+#   [tool.pyright] → python-typing reference/pyright-config.toml
+#   [tool.pytest.ini_options] → python-testing SKILL.md, "Suite structure"
 
 [project]                        # PEP 621 metadata table
 name = "example-tool"

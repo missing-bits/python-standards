@@ -2,10 +2,26 @@
 
 Python coding standards for the uv + ruff + pytest + pyright toolchain:
 uv owns environments, dependencies, and packaging; ruff is linter and
-formatter; pytest runs the tests; pyright checks types (with Astral's
-`ty` as the watched successor). Standards follow community consensus —
+formatter; pytest runs the tests; pyright checks types (Astral's `ty` is
+stable but not part of the toolchain). Standards follow community consensus —
 PEPs, the PyPA packaging guide, official tool docs — with the author's
 preferences on contested points.
+
+## Install
+
+From the Missing Bits marketplace:
+
+```
+/plugin marketplace add missing-bits/claude-plugins
+/plugin install python-standards@missing-bits
+```
+
+Straight from this repository, through its development marketplace:
+
+```
+/plugin marketplace add missing-bits/python-standards
+/plugin install python-standards@python-standards-dev
+```
 
 ## Standards skills
 
