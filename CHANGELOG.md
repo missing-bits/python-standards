@@ -7,6 +7,11 @@ Released versions of this plugin, newest first.
 - `python-project-layout` reference `pyproject.toml` points at the
   existing `pyright-config.toml` and at the `python-testing` skill's
   "Suite structure" section instead of two files that do not exist.
+- `python-typing` records that `ty` is stable and keeps pyright as the
+  type checker until a recorded decision replaces it.
+- `python-project-layout` adds the `layout-uv-owns.bypassed-uv`
+  sub-rule (important): `pip install`, a hand-edited dependency list or
+  system Python, matching the grade `python-plan-review` gives them.
 
 ## 0.6.0 — 2026-12-03
 

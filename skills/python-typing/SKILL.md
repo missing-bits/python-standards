@@ -10,12 +10,12 @@ findings as `(standard: python-typing, rule: <id>)`. Each rule names
 its source: a PEP, the typing spec, an official doc, or `this standard`
 (a recorded house decision).
 
-## Type checker — pyright, watching ty
+## Type checker — pyright
 
 pyright is the standard type checker: typing-spec conformance, speed,
 pydantic v2 support without plugins, and parity with Pylance in the
-editor. Astral's `ty` is the watched successor — revisit this choice when
-`ty` reaches a stable release; until then it is not part of the toolchain.
+editor. Astral's `ty` is stable but not part of the toolchain; pyright
+stays the standard until a recorded decision replaces it.
 
 Run it as `uv run pyright`; configuration lives in `pyproject.toml`
 under `[tool.pyright]` — canonical block in
