@@ -2,6 +2,12 @@
 
 Released versions of this plugin, newest first.
 
+## Unreleased
+
+- `python-project-layout` reference `pyproject.toml` points at the
+  existing `pyright-config.toml` and at the `python-testing` skill's
+  "Suite structure" section instead of two files that do not exist.
+
 ## 0.6.0 — 2026-12-03
 
 - `python-code-review` counts one violation matched by two rules as one
