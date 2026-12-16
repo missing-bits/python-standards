@@ -2,7 +2,7 @@
 
 Released versions of this plugin, newest first.
 
-## Unreleased
+## 0.7.0 — 2026-12-16
 
 - `python-project-layout` reference `pyproject.toml` points at the
   existing `pyright-config.toml` and at the `python-testing` skill's
